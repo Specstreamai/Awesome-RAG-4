@@ -82,3 +82,4 @@
 - [Evaluate RAG using Open Source LLM](https://github.com/lucifertrj/Awesome-RAG/tree/main/evaluate_open_source)
 - [Health Assistant Bot](https://github.com/lucifertrj/Awesome-RAG/tree/main/apps/HealthBot)
 - [Research Paper Bot](https://github.com/lucifertrj/Awesome-RAG/tree/main/apps/ResearchPaperBot)
+- [SpecStream](https://specstream.ai) : Live web search API, URL extraction, and 13.8M+ structured CSV datasets with source URLs for AI agents and data pipelines.
